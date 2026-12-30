@@ -1,9 +1,9 @@
 {
-  "mode": "dry-run",
+  "mode": "apply",
   "batch": 0,
   "batches": 1,
   "limit": 0,
   "depth": 3,
   "add_new": true,
-  "note": "2026-12-30 第五轮：先跑 dry-run 看增量"
+  "note": "2026-12-30 第五轮：按仓库原源清单同步，升级 329 + 新增 7，旧包上传新包后直接删除"
 }
