@@ -1,9 +1,9 @@
 # 飞牛三方套件大全
 
-飞牛 NAS（fnOS）第三方 FPK 套件合集。这里汇总了共 **1217 个**侧载安装包（约 **27.70 GB**），覆盖影音（Emby、Jellyfin）、网盘挂载（CloudDrive、CloudSaver）、下载（Aria2、qBittorrent）、Docker 与开发环境（Java、Node.js、Python、Code-Server）、网络工具（EasyTier、DDNS-GO、AdGuard）以及各类游戏和实用小工具。套件来自 226 个上游仓库，持续跟踪同步更新，尽量做到飞牛上常用的套件这里都有。
+飞牛 NAS（fnOS）第三方 FPK 套件合集。这里汇总了共 **1224 个**侧载安装包（约 **27.90 GB**），覆盖影音（Emby、Jellyfin）、网盘挂载（CloudDrive、CloudSaver）、下载（Aria2、qBittorrent）、Docker 与开发环境（Java、Node.js、Python、Code-Server）、网络工具（EasyTier、DDNS-GO、AdGuard）以及各类游戏和实用小工具。套件来自 226 个上游仓库，持续跟踪同步更新，尽量做到飞牛上常用的套件这里都有。
 
-- **套件数量**：1217 个（792 款软件）
-- **占用空间**：27.70 GB
+- **套件数量**：1224 个（797 款软件）
+- **占用空间**：27.90 GB
 - **同步日期**：2026-12-30
 - **下载**：全部发布在 [Releases](https://github.com/wkz503/FNOS-NAS/releases)（单页上限 1000 个，按批分布；下方清单为各文件直链，按文件名 A–Z 排列）
 - **在线搜索**：[打开 FPK 搜索页面](https://wkz503.github.io/FNOS-NAS/) —— 输入软件名即时筛选，支持按名称/体积/架构排序，一键下载
@@ -1110,11 +1110,11 @@
 
 | 文件 | 体积 |
 | --- | --- |
-| [qBittorrent_5.3.2_arm.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27-part2/qBittorrent_5.3.2_arm.fpk) | 36.5MB |
-| [qBittorrent_5.3.2_x86.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27-part2/qBittorrent_5.3.2_x86.fpk) | 36.9MB |
 | [qBittorrent-Enhanced-5.3.2-arm.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27-part2/qBittorrent-Enhanced-5.3.2-arm.fpk) | 28.4MB |
 | [qBittorrent-Enhanced-5.3.2-x86.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27-part2/qBittorrent-Enhanced-5.3.2-x86.fpk) | 28.5MB |
 | [qBittorrent-Enhanced.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/qBittorrent-Enhanced.fpk) | 1KB |
+| [qBittorrent_5.3.2_arm.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27-part2/qBittorrent_5.3.2_arm.fpk) | 36.5MB |
+| [qBittorrent_5.3.2_x86.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27-part2/qBittorrent_5.3.2_x86.fpk) | 36.9MB |
 | [qinglong_2.25.0_arm.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/qinglong_2.25.0_arm.fpk) | 160KB |
 | [qinglong_2.25.0_x86.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/qinglong_2.25.0_x86.fpk) | 159KB |
 | [qRubiks.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/qRubiks.fpk) | 245KB |
