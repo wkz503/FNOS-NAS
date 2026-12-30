@@ -1,9 +1,9 @@
 {
-  "mode": "apply",
+  "mode": "dry-run",
   "batch": 0,
   "batches": 1,
   "limit": 0,
   "depth": 3,
   "add_new": true,
-  "note": "2026-12-25 第四轮：多 Release 分区发布剩余 Moo 套件并清理旧版"
+  "note": "2026-12-30 第五轮：先跑 dry-run 看增量"
 }
