@@ -1,9 +1,9 @@
 # 飞牛三方套件大全
 
-飞牛 NAS（fnOS）第三方 FPK 套件合集。这里汇总了共 **1224 个**侧载安装包（约 **27.90 GB**），覆盖影音（Emby、Jellyfin）、网盘挂载（CloudDrive、CloudSaver）、下载（Aria2、qBittorrent）、Docker 与开发环境（Java、Node.js、Python、Code-Server）、网络工具（EasyTier、DDNS-GO、AdGuard）以及各类游戏和实用小工具。套件来自 226 个上游仓库，持续跟踪同步更新，尽量做到飞牛上常用的套件这里都有。
+飞牛 NAS（fnOS）第三方 FPK 套件合集。这里汇总了共 **1210 个**侧载安装包（约 **27.72 GB**），覆盖影音（Emby、Jellyfin）、网盘挂载（CloudDrive、CloudSaver）、下载（Aria2、qBittorrent）、Docker 与开发环境（Java、Node.js、Python、Code-Server）、网络工具（EasyTier、DDNS-GO、AdGuard）以及各类游戏和实用小工具。套件来自 226 个上游仓库，持续跟踪同步更新，尽量做到飞牛上常用的套件这里都有。
 
-- **套件数量**：1224 个（797 款软件）
-- **占用空间**：27.90 GB
+- **套件数量**：1210 个（795 款软件）
+- **占用空间**：27.72 GB
 - **同步日期**：2026-12-30
 - **下载**：全部发布在 [Releases](https://github.com/wkz503/FNOS-NAS/releases)（单页上限 1000 个，按批分布；下方清单为各文件直链，按文件名 A–Z 排列）
 - **在线搜索**：[打开 FPK 搜索页面](https://wkz503.github.io/FNOS-NAS/) —— 输入软件名即时筛选，支持按名称/体积/架构排序，一键下载
@@ -560,7 +560,6 @@
 | [fn-zerotier_all_v1.0.9.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/fn-zerotier_all_v1.0.9.fpk) | 78KB |
 | [fn-zfile-v7.2.12.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27-part2/fn-zfile-v7.2.12.fpk) | 58KB |
 | [fnaiapi.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/fnaiapi.fpk) | 3.4MB |
-| [FnCal_1.0.27_arm.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/FnCal_1.0.27_arm.fpk) | 21.5MB |
 | [FnCal_1.0.27_x86.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/FnCal_1.0.27_x86.fpk) | 21.5MB |
 | [fnclearup.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/fnclearup.fpk) | 605KB |
 | [FnComponent-1.1.1-arm.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/FnComponent-1.1.1-arm.fpk) | 149KB |
@@ -581,9 +580,7 @@
 | [fnm3u8.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/fnm3u8.fpk) | 369KB |
 | [fnm3u8dl.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/fnm3u8dl.fpk) | 6.4MB |
 | [fnmedia-dl-0.1.23.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/fnmedia-dl-0.1.23.fpk) | 5.8MB |
-| [fnmedia-dl-main-v0.2.2.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/fnmedia-dl-main-v0.2.2.fpk) | 25.5MB |
 | [fnmedia-dl_0.2.2-r1_arm.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/fnmedia-dl_0.2.2-r1_arm.fpk) | 25.5MB |
-| [fnmedia-dl_0.2.2-r1_x86.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/fnmedia-dl_0.2.2-r1_x86.fpk) | 25.5MB |
 | [fnmedia-ext-2.0.1-beta.5-full.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27-part2/fnmedia-ext-2.0.1-beta.5-full.fpk) | 29.3MB |
 | [fnmonitor_2.42.46_arm.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27-part2/fnmonitor_2.42.46_arm.fpk) | 755KB |
 | [fnmonitor_2.42.46_x86.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27-part2/fnmonitor_2.42.46_x86.fpk) | 755KB |
@@ -601,7 +598,6 @@
 | [fnos_kvmm_v1.0.1-x86.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/fnos_kvmm_v1.0.1-x86.fpk) | 4.0MB |
 | [fnosnassign_v1.0.0.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/fnosnassign_v1.0.0.fpk) | 11.5MB |
 | [fnosoidcbridge_0.7.2-r1_arm.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/fnosoidcbridge_0.7.2-r1_arm.fpk) | 6.4MB |
-| [fnosoidcbridge_0.7.2-r1_x86.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/fnosoidcbridge_0.7.2-r1_x86.fpk) | 6.4MB |
 | [fnpack-editor-1.1.0-arm.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/fnpack-editor-1.1.0-arm.fpk) | 2.9MB |
 | [fnpack-editor-1.1.0-x86.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/fnpack-editor-1.1.0-x86.fpk) | 3.2MB |
 | [fnpackup.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/fnpackup.fpk) | 36KB |
@@ -617,10 +613,7 @@
 | [fpk-cloudreve-arm-v4.19.1.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/fpk-cloudreve-arm-v4.19.1.fpk) | 33.7MB |
 | [fpk-cloudreve-x86-v4.19.1.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/fpk-cloudreve-x86-v4.19.1.fpk) | 35.8MB |
 | [fpk-cloudreve.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/fpk-cloudreve.fpk) | 35.6MB |
-| [fpk-cloudreve_arm.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/fpk-cloudreve_arm.fpk) | 33.7MB |
-| [fpk-cloudreve_x86.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/fpk-cloudreve_x86.fpk) | 35.8MB |
 | [fpk-dnsmgr-v2.22.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/fpk-dnsmgr-v2.22.fpk) | 19KB |
-| [fpk-dockercopilot.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/fpk-dockercopilot.fpk) | 12.2MB |
 | [fpk-dockercopilot_arm.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/fpk-dockercopilot_arm.fpk) | 11.5MB |
 | [fpk-dockercopilot_x86.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/fpk-dockercopilot_x86.fpk) | 12.2MB |
 | [fpk-EpicAwesomeGamer.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/fpk-EpicAwesomeGamer.fpk) | 687.6MB |
@@ -820,14 +813,12 @@
 | [lidarr_3.1.6.5079-r1_x86.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/lidarr_3.1.6.5079-r1_x86.fpk) | 98.4MB |
 | [lifeRestart.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/lifeRestart.fpk) | 90KB |
 | [lijin.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/lijin.fpk) | 1.2MB |
-| [linker.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/linker.fpk) | 44KB |
 | [linker_arm.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/linker_arm.fpk) | 44KB |
 | [linker_x86.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/linker_x86.fpk) | 44KB |
 | [linkwarden_2.18.0_arm.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/linkwarden_2.18.0_arm.fpk) | 150KB |
 | [linkwarden_2.18.0_x86.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/linkwarden_2.18.0_x86.fpk) | 150KB |
 | [LitePan_1.0.0-r1_arm.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/LitePan_1.0.0-r1_arm.fpk) | 16.2MB |
 | [LitePan_1.1.0_fnOS_x86.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27-part2/LitePan_1.1.0_fnOS_x86.fpk) | 16.7MB |
-| [LitePan_arm_1.0.0.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/LitePan_arm_1.0.0.fpk) | 16.2MB |
 | [LitePan_x86_1.0.0.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/LitePan_x86_1.0.0.fpk) | 17.2MB |
 | [llm2api.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/llm2api.fpk) | 2.6MB |
 | [lobechat_v1.0.0.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/lobechat_v1.0.0.fpk) | 305KB |
@@ -891,7 +882,6 @@
 | [memos_26.11.3-r1_arm.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/memos_26.11.3-r1_arm.fpk) | 22.9MB |
 | [memos_26.11.3-r1_x86.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/memos_26.11.3-r1_x86.fpk) | 24.9MB |
 | [menote_1.0.0-r2_arm.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/menote_1.0.0-r2_arm.fpk) | 125KB |
-| [menote_1.0.0-r2_x86.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/menote_1.0.0-r2_x86.fpk) | 125KB |
 | [metatube_1.4.1-r1_arm.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/metatube_1.4.1-r1_arm.fpk) | 15.0MB |
 | [metatube_1.4.1-r1_x86.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/metatube_1.4.1-r1_x86.fpk) | 16.5MB |
 | [metube_2026.12.25_arm.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27-part2/metube_2026.12.25_arm.fpk) | 25KB |
@@ -1037,7 +1027,6 @@
 | [opensurge_0.1.1-r1_arm.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/opensurge_0.1.1-r1_arm.fpk) | 124KB |
 | [opensurge_0.1.1-r1_x86.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/opensurge_0.1.1-r1_x86.fpk) | 124KB |
 | [OrangeSurvey_all.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/OrangeSurvey_all.fpk) | 100KB |
-| [OVSSwitch_arm.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/OVSSwitch_arm.fpk) | 208KB |
 | [OVSSwitch_x86.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/OVSSwitch_x86.fpk) | 208KB |
 
 ## P
@@ -1094,7 +1083,6 @@
 | [pt-tools_1.6.1_arm.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27-part2/pt-tools_1.6.1_arm.fpk) | 18.6MB |
 | [pt-tools_1.6.1_x86.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27-part2/pt-tools_1.6.1_x86.fpk) | 22.1MB |
 | [pushme-server_1.0.0-r2_arm.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27-part2/pushme-server_1.0.0-r2_arm.fpk) | 9KB |
-| [pushme-server_1.0.0-r2_x86.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27-part2/pushme-server_1.0.0-r2_x86.fpk) | 9KB |
 | [puter_26.11-r1_arm.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27-part2/puter_26.11-r1_arm.fpk) | 38KB |
 | [puter_26.11-r1_x86.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27-part2/puter_26.11-r1_x86.fpk) | 38KB |
 | [pvz-portable.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/pvz-portable.fpk) | 42.2MB |
@@ -1219,7 +1207,6 @@
 | [tautulli_2.19.2-r1_arm.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/tautulli_2.19.2-r1_arm.fpk) | 84KB |
 | [tautulli_2.19.2-r1_x86.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/tautulli_2.19.2-r1_x86.fpk) | 84KB |
 | [Teamspeaker-3.13.7-x86.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/Teamspeaker-3.13.7-x86.fpk) | 10.0MB |
-| [Teamspeaker.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/Teamspeaker.fpk) | 10.0MB |
 | [Teamspeaker6-6.0.0-arm.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/Teamspeaker6-6.0.0-arm.fpk) | 27.7MB |
 | [Teamspeaker6-6.0.0-x86.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/Teamspeaker6-6.0.0-x86.fpk) | 27.0MB |
 | [templeRun2.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/templeRun2.fpk) | 265KB |
@@ -1307,7 +1294,6 @@
 | [wb2mgr-2.19.3-x86.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27-part2/wb2mgr-2.19.3-x86.fpk) | 56.0MB |
 | [we-mp-rss.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/we-mp-rss.fpk) | 68KB |
 | [webcs.copy.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/webcs.copy.fpk) | 67KB |
-| [webcs.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/webcs.fpk) | 67KB |
 | [WebEngine_v1.4.91_arm.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/WebEngine_v1.4.91_arm.fpk) | 118.6MB |
 | [WebEngine_v1.4.91_x86.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/WebEngine_v1.4.91_x86.fpk) | 121.1MB |
 | [webintosh.fpk](https://github.com/wkz503/FNOS-NAS/releases/download/fnos-2026.11.27/webintosh.fpk) | 176KB |
