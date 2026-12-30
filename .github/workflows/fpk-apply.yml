@@ -42,7 +42,7 @@ jobs:
           REPO: ${{ github.repository }}
           TAG: fnos-2026.11.27
         run: |
-          python3 scripts/sync_fpk.py \
+          python3 scripts/sync_fast.py \
             --mode "${{ steps.p.outputs.mode }}" \
             --batch "${{ steps.p.outputs.batch }}" \
             --batches "${{ steps.p.outputs.batches }}" \
