@@ -1,4 +1,4 @@
-# FPK 同步报告（dry-run）
+# FPK 同步报告（apply）
 
 - 仓库：`wkz503/FNOS-NAS` 标签：`fnos-2026.11.27-part2, fnos-2026.11.27`
 - 当前资产：1217 个
